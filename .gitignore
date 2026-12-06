@@ -1,0 +1,10 @@
+# Private Dateien, die nicht hochgeladen werden sollen
+Recommendations_with_IBM_orig.ipynb
+Prompt.txt
+Projekt-Rubrik.pdf
+Data_Scientist_Udacity_v2.pdf
+
+# Python / Umgebung
+.venv/
+__pycache__/
+.ipynb_checkpoints/
